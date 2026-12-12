@@ -21,7 +21,7 @@ final class ConsoleInput {
         if (value == ' ') {
             return Key.SPACE;
         }
-        if (value == '\n' || value == '\r') {
+        if (value == 'e' || value == 'E') {
             return Key.ENTER;
         }
         if (value == 'q' || value == 'Q') {

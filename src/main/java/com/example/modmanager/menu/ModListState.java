@@ -23,7 +23,7 @@ final class ModListState implements MenuState {
                 String marker = i == selected ? ">" : " ";
                 System.out.printf("%s [%s] %s%n", marker, mod.isEnabled() ? "x" : " ", mod.getDisplayName());
             }
-            System.out.println("Arrow keys: navigate | Space: toggle | Enter: options | b: back | q: save and exit");
+            System.out.println("w & a: navigate | space: toggle | e: options | b: back | q: save and exit");
         }
         try {
             switch (menu.readKey()) {
